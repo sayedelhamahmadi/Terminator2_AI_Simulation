@@ -1,4 +1,3 @@
-
 class Environment:
     def __init__(self, width=20, height=20):
         self.width = width

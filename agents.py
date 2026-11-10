@@ -1,4 +1,3 @@
-
 class Agent:
     def __init__(self, name, x, y, health, energy):
         self.name = name
