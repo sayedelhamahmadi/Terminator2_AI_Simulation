@@ -30,6 +30,10 @@ def main():
     john = JohnConnor(2, 2)
     guardian = T800(3, 2)
     enemy = T1000(4, 2)
+
+    # Register agents for collision detection
+    environment.agents = [john, guardian, enemy]
+
     guardian_ai = T800AIController(guardian, john, enemy)
     combat = CombatSystem()
 
