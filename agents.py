@@ -10,6 +10,33 @@ class Agent:
     def get_position(self):
         return self.x, self.y
 
+    def move_towards(self, target_x, target_y, environment, pathfinder):
+        # Calculate a route to the target
+        start = self.get_position()
+        goal = (target_x, target_y)
+
+        path = pathfinder.find_path(start, goal)
+
+        # No path available
+        if not path:
+            print(f"{self.name}: No route to {goal}")
+            return False
+
+        # Already at the destination
+        if len(path) == 1:
+            print(f"{self.name}: Already at destination")
+            return False
+
+        # Choose the next cell on the calculated route
+        next_x, next_y = path[1]
+
+        dx = next_x - self.x
+        dy = next_y - self.y
+
+        # Use our existing movement method
+        return self.move(dx, dy, environment)
+
+
     def move(self, dx, dy, environment):
         new_x = self.x + dx
         new_y = self.y + dy
