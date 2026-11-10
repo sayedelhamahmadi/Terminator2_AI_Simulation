@@ -5,8 +5,11 @@ class T800AIController:
         self.john = john
         self.enemy = enemy
 
-        self.threat_distance = 6
+        # Improved threat detection
         self.critical_distance = 2
+        self.intercept_distance = 10
+        self.alert_distance = 14
+
         self.low_energy_threshold = 20
         self.max_energy = 150
 
@@ -19,60 +22,56 @@ class T800AIController:
         )
 
     def decide(self):
-        guardian = self.guardian
-        john = self.john
-        enemy = self.enemy
-
-        distance_to_enemy = self.calculate_distance(
-            enemy, john
+        threat_distance = self.calculate_distance(
+            self.enemy, self.john
         )
 
-        distance_to_john = self.calculate_distance(
-            guardian, john
+        guardian_distance = self.calculate_distance(
+            self.guardian, self.john
         )
 
-        # If enemy has been defeated, follow John
-        if not enemy.is_alive():
+        # No threat when the enemy is eliminated
+        if not self.enemy.is_alive():
             state = "FOLLOW"
 
-        # Immediate danger takes priority
-        elif distance_to_enemy <= self.critical_distance:
+        # Immediate threats override energy recovery
+        elif threat_distance <= self.critical_distance:
             state = "INTERCEPT"
 
-        # Recover energy when danger is not immediate
-        elif guardian.energy <= self.low_energy_threshold:
+        # Recover only when danger is not approaching
+        elif (
+            self.guardian.energy <= self.low_energy_threshold
+            and threat_distance > self.intercept_distance
+        ):
             state = "RECOVER"
 
-        # Threat is approaching and guardian is near John
+        # Proactively intercept approaching threats
+        elif threat_distance <= self.intercept_distance:
+            state = "INTERCEPT"
+
+        # Defensive positioning before interception
         elif (
-            distance_to_enemy <= self.threat_distance
-            and distance_to_john <= 2
+            threat_distance <= self.alert_distance
+            and guardian_distance <= 2
         ):
             state = "GUARD"
 
-        # Threat is approaching but guardian is too far away
-        elif distance_to_enemy <= self.threat_distance:
-            state = "INTERCEPT"
-
+        # Otherwise follow John
         else:
             state = "FOLLOW"
 
-        guardian.state = state
+        self.guardian.state = state
 
         self.decision_history.append({
             "state": state,
-            "threat_distance": distance_to_enemy,
-            "guardian_distance": distance_to_john,
-            "energy": guardian.energy
+            "threat_distance": threat_distance,
+            "guardian_distance": guardian_distance,
+            "energy": self.guardian.energy
         })
 
         return state
 
     def find_guard_position(self, environment):
-        john = self.john
-        enemy = self.enemy
-
-        # Candidate positions adjacent to John
         directions = [
             (0, -1),
             (0, 1),
@@ -83,22 +82,20 @@ class T800AIController:
         possible_positions = []
 
         for dx, dy in directions:
-            x = john.x + dx
-            y = john.y + dy
+            x = self.john.x + dx
+            y = self.john.y + dy
 
             if not environment.is_valid_position(x, y):
                 continue
 
-            occupied = False
-
-            for agent in getattr(environment, "agents", []):
-                if (
-                    agent is not self.guardian
-                    and agent.is_alive()
-                    and agent.get_position() == (x, y)
-                ):
-                    occupied = True
-                    break
+            occupied = any(
+                agent is not self.guardian
+                and agent.is_alive()
+                and agent.get_position() == (x, y)
+                for agent in getattr(
+                    environment, "agents", []
+                )
+            )
 
             if not occupied:
                 possible_positions.append((x, y))
@@ -106,12 +103,12 @@ class T800AIController:
         if not possible_positions:
             return None
 
-        # Prefer a position close to the threat
+        # Prefer a position facing the approaching threat
         return min(
             possible_positions,
-            key=lambda pos: (
-                abs(pos[0] - enemy.x)
-                + abs(pos[1] - enemy.y)
+            key=lambda position: (
+                abs(position[0] - self.enemy.x)
+                + abs(position[1] - self.enemy.y)
             )
         )
 
@@ -132,6 +129,8 @@ class T800AIController:
             )
 
         elif state == "INTERCEPT":
+            print("T-800: Intercepting approaching threat!")
+
             return self.guardian.move_towards(
                 self.enemy.x,
                 self.enemy.y,
@@ -140,14 +139,16 @@ class T800AIController:
             )
 
         elif state == "GUARD":
-            target = self.find_guard_position(environment)
+            target = self.find_guard_position(
+                environment
+            )
 
             if target is None:
                 print("T-800: No available guard position.")
                 return False
 
             if self.guardian.get_position() == target:
-                print("T-800: Already guarding position.")
+                print("T-800: Holding defensive position.")
                 return False
 
             return self.guardian.move_towards(
@@ -189,53 +190,60 @@ if __name__ == "__main__":
         guardian, john, enemy
     )
 
-    print("=== ADVANCED T-800 AI TESTS ===")
+    print("=== PROACTIVE GUARDIAN AI TESTS ===")
 
-    # Test 1: Enemy far away
+    # Test 1: Distant enemy
     print("\nTest 1: FOLLOW")
     assert controller.decide() == "FOLLOW"
     print("PASS: Guardian follows John")
 
-    # Test 2: Enemy extremely close
-    print("\nTest 2: INTERCEPT")
+    # Test 2: Immediate threat
+    print("\nTest 2: Emergency INTERCEPT")
     enemy.x, enemy.y = 3, 3
 
     assert controller.decide() == "INTERCEPT"
-    print("PASS: Guardian intercepts immediate threat")
+    print("PASS: Immediate threat intercepted")
 
-    # Test 3: Approaching threat
+    # Test 3: Alert distance
     print("\nTest 3: GUARD")
-    enemy.x, enemy.y = 6, 3
+    enemy.x, enemy.y = 12, 3
 
     assert controller.decide() == "GUARD"
-    print("PASS: Guardian selects protective positioning")
+    print("PASS: Guardian prepares defensive position")
 
-    # Test 4: Low energy
-    print("\nTest 4: RECOVER")
+    # Test 4: Proactive interception
+    print("\nTest 4: Early INTERCEPT")
+    enemy.x, enemy.y = 9, 3
+
+    assert controller.decide() == "INTERCEPT"
+    print("PASS: Threat detected early")
+
+    # Test 5: Recovery
+    print("\nTest 5: RECOVER")
     guardian.energy = 10
     enemy.x, enemy.y = 17, 17
 
     assert controller.decide() == "RECOVER"
-    print("PASS: Guardian conserves energy")
+    print("PASS: Energy recovery prioritised")
 
-    # Test 5: Immediate threat overrides low energy
-    print("\nTest 5: Emergency response")
-    enemy.x, enemy.y = 3, 3
+    # Test 6: Danger overrides low energy
+    print("\nTest 6: Emergency priority")
+    enemy.x, enemy.y = 9, 3
 
     assert controller.decide() == "INTERCEPT"
-    print("PASS: Guardian prioritises immediate danger")
+    print("PASS: Threat overrides recovery")
 
-    # Test 6: Enemy defeated
-    print("\nTest 6: Enemy eliminated")
+    # Test 7: Defeated enemy
+    print("\nTest 7: Enemy eliminated")
     enemy.health = 0
 
     assert controller.decide() == "FOLLOW"
     print("PASS: Guardian resumes following John")
 
-    # Test 7: Verify decision logging
-    print("\nTest 7: Decision history")
+    # Test 8: Decision logging
+    print("\nTest 8: Decision history")
 
-    assert len(controller.decision_history) == 6
+    assert len(controller.decision_history) == 7
     assert all(
         "state" in record
         and "threat_distance" in record
@@ -243,8 +251,8 @@ if __name__ == "__main__":
         for record in controller.decision_history
     )
 
-    print("PASS: AI decisions recorded")
+    print("PASS: Decisions recorded correctly")
 
     print("\n================================")
-    print("ALL 7 ADVANCED AI TESTS PASSED")
+    print("ALL 8 PROACTIVE AI TESTS PASSED")
     print("================================")
