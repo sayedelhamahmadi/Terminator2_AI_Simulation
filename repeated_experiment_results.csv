@@ -1,0 +1,301 @@
+scenario,trial,enemy_mode,enemy_start_x,enemy_start_y,outcome,steps,john_survived,john_health,guardian_health,enemy_health,enemy_search,enemy_pursuit,enemy_flank
+Close threat,1,Original,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,1,Upgraded,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,2,Original,4,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,2,Upgraded,4,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,6
+Close threat,3,Original,5,3,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,3,Upgraded,5,3,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,4,Original,5,3,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,4,Upgraded,5,3,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,5,Original,6,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,5,Upgraded,6,2,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,6,Original,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,6,Upgraded,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,7,Original,3,4,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,7,Upgraded,3,4,ENEMY ELIMINATED,29,1,100,200,0,6,0,23
+Close threat,8,Original,6,1,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,8,Upgraded,6,1,ESCAPED,32,1,100,200,30,29,1,1
+Close threat,9,Original,6,1,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,9,Upgraded,6,1,ESCAPED,32,1,100,200,30,29,1,1
+Close threat,10,Original,5,4,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,10,Upgraded,5,4,ENEMY ELIMINATED,37,1,100,200,0,0,1,36
+Close threat,11,Original,5,0,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,11,Upgraded,5,0,ESCAPED,32,1,100,200,30,29,1,1
+Close threat,12,Original,6,0,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,12,Upgraded,6,0,ENEMY ELIMINATED,7,1,100,200,0,2,2,3
+Close threat,13,Original,5,4,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,13,Upgraded,5,4,ENEMY ELIMINATED,37,1,100,200,0,0,1,36
+Close threat,14,Original,5,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,14,Upgraded,5,2,ESCAPED,32,1,100,200,180,0,0,31
+Close threat,15,Original,6,0,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,15,Upgraded,6,0,ENEMY ELIMINATED,7,1,100,200,0,2,2,3
+Close threat,16,Original,5,1,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,16,Upgraded,5,1,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,17,Original,3,4,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,17,Upgraded,3,4,ENEMY ELIMINATED,29,1,100,200,0,6,0,23
+Close threat,18,Original,2,0,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,18,Upgraded,2,0,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,19,Original,6,1,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,19,Upgraded,6,1,ESCAPED,32,1,100,200,30,29,1,1
+Close threat,20,Original,2,3,JOHN ELIMINATED,5,0,0,200,30,0,0,0
+Close threat,20,Upgraded,2,3,ENEMY ELIMINATED,31,1,100,200,0,6,0,25
+Close threat,21,Original,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,21,Upgraded,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,22,Original,4,1,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,22,Upgraded,4,1,ESCAPED,32,1,100,200,30,29,0,2
+Close threat,23,Original,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,23,Upgraded,2,4,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,24,Original,5,1,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,24,Upgraded,5,1,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,25,Original,2,0,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,25,Upgraded,2,0,ENEMY ELIMINATED,6,1,100,200,0,0,1,5
+Close threat,26,Original,6,3,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,26,Upgraded,6,3,ESCAPED,42,1,100,200,180,0,1,40
+Close threat,27,Original,5,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,27,Upgraded,5,2,ESCAPED,32,1,100,200,180,0,0,31
+Close threat,28,Original,6,3,ENEMY ELIMINATED,7,1,100,200,0,0,0,0
+Close threat,28,Upgraded,6,3,ESCAPED,42,1,100,200,180,0,1,40
+Close threat,29,Original,4,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,29,Upgraded,4,2,ENEMY ELIMINATED,6,1,100,200,0,0,0,6
+Close threat,30,Original,3,3,ENEMY ELIMINATED,6,1,100,200,0,0,0,0
+Close threat,30,Upgraded,3,3,ENEMY ELIMINATED,6,1,100,200,0,0,0,6
+Distant threat,1,Original,17,17,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,1,Upgraded,17,17,ENEMY ELIMINATED,20,1,100,200,0,11,4,5
+Distant threat,2,Original,16,18,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,2,Upgraded,16,18,ENEMY ELIMINATED,21,1,100,200,0,11,5,5
+Distant threat,3,Original,17,16,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,3,Upgraded,17,16,ENEMY ELIMINATED,39,1,100,200,0,11,3,25
+Distant threat,4,Original,17,16,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,4,Upgraded,17,16,ENEMY ELIMINATED,39,1,100,200,0,11,3,25
+Distant threat,5,Original,17,17,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,5,Upgraded,17,17,ENEMY ELIMINATED,20,1,100,200,0,11,4,5
+Distant threat,6,Original,19,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,6,Upgraded,19,18,ENEMY ELIMINATED,39,1,100,200,0,13,3,23
+Distant threat,7,Original,18,16,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,7,Upgraded,18,16,ENEMY ELIMINATED,20,1,100,200,0,11,4,5
+Distant threat,8,Original,19,15,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,8,Upgraded,19,15,ENEMY ELIMINATED,20,1,100,200,0,11,4,5
+Distant threat,9,Original,15,17,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,9,Upgraded,15,17,ENEMY ELIMINATED,20,1,100,200,0,10,5,5
+Distant threat,10,Original,19,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,10,Upgraded,19,18,ENEMY ELIMINATED,39,1,100,200,0,13,3,23
+Distant threat,11,Original,17,15,ENEMY ELIMINATED,19,1,100,200,0,0,0,0
+Distant threat,11,Upgraded,17,15,ENEMY ELIMINATED,19,1,100,200,0,10,4,5
+Distant threat,12,Original,15,17,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,12,Upgraded,15,17,ENEMY ELIMINATED,20,1,100,200,0,10,5,5
+Distant threat,13,Original,18,17,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,13,Upgraded,18,17,ENEMY ELIMINATED,39,1,100,200,0,12,3,24
+Distant threat,14,Original,18,17,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,14,Upgraded,18,17,ENEMY ELIMINATED,39,1,100,200,0,12,3,24
+Distant threat,15,Original,16,19,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,15,Upgraded,16,19,ENEMY ELIMINATED,41,1,100,200,0,12,4,25
+Distant threat,16,Original,16,19,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,16,Upgraded,16,19,ENEMY ELIMINATED,41,1,100,200,0,12,4,25
+Distant threat,17,Original,17,19,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,17,Upgraded,17,19,ENEMY ELIMINATED,22,1,100,200,0,12,5,5
+Distant threat,18,Original,15,19,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,18,Upgraded,15,19,ENEMY ELIMINATED,20,1,100,200,0,11,4,5
+Distant threat,19,Original,19,15,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,19,Upgraded,19,15,ENEMY ELIMINATED,20,1,100,200,0,11,4,5
+Distant threat,20,Original,19,17,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,20,Upgraded,19,17,ENEMY ELIMINATED,21,1,100,200,0,12,4,5
+Distant threat,21,Original,19,17,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,21,Upgraded,19,17,ENEMY ELIMINATED,21,1,100,200,0,12,4,5
+Distant threat,22,Original,18,18,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,22,Upgraded,18,18,ENEMY ELIMINATED,21,1,100,200,0,12,4,5
+Distant threat,23,Original,16,19,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,23,Upgraded,16,19,ENEMY ELIMINATED,41,1,100,200,0,12,4,25
+Distant threat,24,Original,15,15,ENEMY ELIMINATED,18,1,100,200,0,0,0,0
+Distant threat,24,Upgraded,15,15,ENEMY ELIMINATED,18,1,100,200,0,9,4,5
+Distant threat,25,Original,19,17,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Distant threat,25,Upgraded,19,17,ENEMY ELIMINATED,21,1,100,200,0,12,4,5
+Distant threat,26,Original,17,16,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,26,Upgraded,17,16,ENEMY ELIMINATED,39,1,100,200,0,11,3,25
+Distant threat,27,Original,17,16,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,27,Upgraded,17,16,ENEMY ELIMINATED,39,1,100,200,0,11,3,25
+Distant threat,28,Original,17,19,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,28,Upgraded,17,19,ENEMY ELIMINATED,22,1,100,200,0,12,5,5
+Distant threat,29,Original,17,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Distant threat,29,Upgraded,17,18,ENEMY ELIMINATED,41,1,100,200,0,12,3,26
+Distant threat,30,Original,15,17,ENEMY ELIMINATED,20,1,100,200,0,0,0,0
+Distant threat,30,Upgraded,15,17,ENEMY ELIMINATED,20,1,100,200,0,10,5,5
+Mid-range threat,1,Original,9,8,ENEMY ELIMINATED,15,1,100,200,0,0,0,0
+Mid-range threat,1,Upgraded,9,8,ESCAPED,44,1,100,200,180,3,6,34
+Mid-range threat,2,Original,10,10,ENEMY ELIMINATED,12,1,100,200,0,0,0,0
+Mid-range threat,2,Upgraded,10,10,ENEMY ELIMINATED,12,1,100,200,0,4,3,5
+Mid-range threat,3,Original,10,9,ENEMY ELIMINATED,15,1,100,200,0,0,0,0
+Mid-range threat,3,Upgraded,10,9,ESCAPED,44,1,100,200,180,4,5,34
+Mid-range threat,4,Original,10,7,ENEMY ELIMINATED,11,1,100,200,0,0,0,0
+Mid-range threat,4,Upgraded,10,7,ESCAPED,42,1,100,200,180,3,2,36
+Mid-range threat,5,Original,7,9,ENEMY ELIMINATED,11,1,100,200,0,0,0,0
+Mid-range threat,5,Upgraded,7,9,ENEMY ELIMINATED,11,1,100,200,0,2,4,5
+Mid-range threat,6,Original,9,9,ENEMY ELIMINATED,13,1,100,200,0,0,0,0
+Mid-range threat,6,Upgraded,9,9,ENEMY ELIMINATED,13,1,100,200,0,3,5,5
+Mid-range threat,7,Original,10,8,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,7,Upgraded,10,8,ESCAPED,40,1,100,200,180,3,36,0
+Mid-range threat,8,Original,11,6,ESCAPED,32,1,100,200,180,0,0,0
+Mid-range threat,8,Upgraded,11,6,ESCAPED,32,1,100,200,180,31,0,0
+Mid-range threat,9,Original,10,7,ENEMY ELIMINATED,11,1,100,200,0,0,0,0
+Mid-range threat,9,Upgraded,10,7,ESCAPED,42,1,100,200,180,3,2,36
+Mid-range threat,10,Original,9,8,ENEMY ELIMINATED,15,1,100,200,0,0,0,0
+Mid-range threat,10,Upgraded,9,8,ESCAPED,44,1,100,200,180,3,6,34
+Mid-range threat,11,Original,10,8,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,11,Upgraded,10,8,ESCAPED,40,1,100,200,180,3,36,0
+Mid-range threat,12,Original,8,9,ENEMY ELIMINATED,13,1,100,200,0,0,0,0
+Mid-range threat,12,Upgraded,8,9,ESCAPED,42,1,100,200,180,3,2,36
+Mid-range threat,13,Original,9,9,ENEMY ELIMINATED,13,1,100,200,0,0,0,0
+Mid-range threat,13,Upgraded,9,9,ENEMY ELIMINATED,13,1,100,200,0,3,5,5
+Mid-range threat,14,Original,10,10,ENEMY ELIMINATED,12,1,100,200,0,0,0,0
+Mid-range threat,14,Upgraded,10,10,ENEMY ELIMINATED,12,1,100,200,0,4,3,5
+Mid-range threat,15,Original,10,7,ENEMY ELIMINATED,11,1,100,200,0,0,0,0
+Mid-range threat,15,Upgraded,10,7,ESCAPED,42,1,100,200,180,3,2,36
+Mid-range threat,16,Original,10,8,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,16,Upgraded,10,8,ESCAPED,40,1,100,200,180,3,36,0
+Mid-range threat,17,Original,10,8,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,17,Upgraded,10,8,ESCAPED,40,1,100,200,180,3,36,0
+Mid-range threat,18,Original,7,6,ENEMY ELIMINATED,9,1,100,200,0,0,0,0
+Mid-range threat,18,Upgraded,7,6,ENEMY ELIMINATED,14,1,100,200,0,7,2,5
+Mid-range threat,19,Original,10,10,ENEMY ELIMINATED,12,1,100,200,0,0,0,0
+Mid-range threat,19,Upgraded,10,10,ENEMY ELIMINATED,12,1,100,200,0,4,3,5
+Mid-range threat,20,Original,8,8,ENEMY ELIMINATED,13,1,100,200,0,0,0,0
+Mid-range threat,20,Upgraded,8,8,ENEMY ELIMINATED,13,1,100,200,0,2,6,5
+Mid-range threat,21,Original,7,10,ENEMY ELIMINATED,12,1,100,200,0,0,0,0
+Mid-range threat,21,Upgraded,7,10,ESCAPED,40,1,100,200,180,3,3,33
+Mid-range threat,22,Original,7,7,ENEMY ELIMINATED,9,1,100,200,0,0,0,0
+Mid-range threat,22,Upgraded,7,7,ENEMY ELIMINATED,9,1,100,200,0,1,3,5
+Mid-range threat,23,Original,11,9,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,23,Upgraded,11,9,ESCAPED,40,1,100,200,180,4,35,0
+Mid-range threat,24,Original,10,8,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,24,Upgraded,10,8,ESCAPED,40,1,100,200,180,3,36,0
+Mid-range threat,25,Original,11,8,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,25,Upgraded,11,8,ESCAPED,40,1,100,200,180,4,35,0
+Mid-range threat,26,Original,7,9,ENEMY ELIMINATED,11,1,100,200,0,0,0,0
+Mid-range threat,26,Upgraded,7,9,ENEMY ELIMINATED,11,1,100,200,0,2,4,5
+Mid-range threat,27,Original,11,9,ESCAPED,40,1,100,200,180,0,0,0
+Mid-range threat,27,Upgraded,11,9,ESCAPED,40,1,100,200,180,4,35,0
+Mid-range threat,28,Original,11,6,ESCAPED,32,1,100,200,180,0,0,0
+Mid-range threat,28,Upgraded,11,6,ESCAPED,32,1,100,200,180,31,0,0
+Mid-range threat,29,Original,9,9,ENEMY ELIMINATED,13,1,100,200,0,0,0,0
+Mid-range threat,29,Upgraded,9,9,ENEMY ELIMINATED,13,1,100,200,0,3,5,5
+Mid-range threat,30,Original,10,7,ENEMY ELIMINATED,11,1,100,200,0,0,0,0
+Mid-range threat,30,Upgraded,10,7,ESCAPED,42,1,100,200,180,3,2,36
+Low guardian energy,1,Original,15,19,JOHN ELIMINATED,52,0,0,200,60,0,0,0
+Low guardian energy,1,Upgraded,15,19,JOHN ELIMINATED,52,0,0,200,60,11,36,5
+Low guardian energy,2,Original,18,15,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,2,Upgraded,18,15,TIME LIMIT,60,1,100,200,180,11,18,31
+Low guardian energy,3,Original,16,17,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,3,Upgraded,16,17,TIME LIMIT,60,1,100,200,180,11,18,31
+Low guardian energy,4,Original,15,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,4,Upgraded,15,18,TIME LIMIT,60,1,100,200,180,11,18,31
+Low guardian energy,5,Original,19,15,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,5,Upgraded,19,15,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low guardian energy,6,Original,19,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,6,Upgraded,19,17,ENEMY ELIMINATED,24,1,100,200,0,12,7,5
+Low guardian energy,7,Original,17,19,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,7,Upgraded,17,19,ENEMY ELIMINATED,23,1,100,200,0,12,6,5
+Low guardian energy,8,Original,19,16,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,8,Upgraded,19,16,JOHN ELIMINATED,54,0,0,200,180,12,23,19
+Low guardian energy,9,Original,18,15,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,9,Upgraded,18,15,TIME LIMIT,60,1,100,200,180,11,18,31
+Low guardian energy,10,Original,19,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,10,Upgraded,19,17,ENEMY ELIMINATED,24,1,100,200,0,12,7,5
+Low guardian energy,11,Original,18,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,11,Upgraded,18,17,JOHN ELIMINATED,54,0,0,200,180,12,24,18
+Low guardian energy,12,Original,16,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,12,Upgraded,16,18,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low guardian energy,13,Original,18,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,13,Upgraded,18,17,JOHN ELIMINATED,54,0,0,200,180,12,24,18
+Low guardian energy,14,Original,17,17,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,14,Upgraded,17,17,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low guardian energy,15,Original,19,16,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,15,Upgraded,19,16,JOHN ELIMINATED,54,0,0,200,180,12,23,19
+Low guardian energy,16,Original,16,19,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,16,Upgraded,16,19,TIME LIMIT,60,1,100,200,180,12,18,30
+Low guardian energy,17,Original,18,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,17,Upgraded,18,17,JOHN ELIMINATED,54,0,0,200,180,12,24,18
+Low guardian energy,18,Original,19,15,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,18,Upgraded,19,15,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low guardian energy,19,Original,18,16,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,19,Upgraded,18,16,ENEMY ELIMINATED,23,1,100,200,0,11,7,5
+Low guardian energy,20,Original,19,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low guardian energy,20,Upgraded,19,17,ENEMY ELIMINATED,24,1,100,200,0,12,7,5
+Low guardian energy,21,Original,18,15,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,21,Upgraded,18,15,TIME LIMIT,60,1,100,200,180,11,18,31
+Low guardian energy,22,Original,17,17,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,22,Upgraded,17,17,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low guardian energy,23,Original,17,18,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,23,Upgraded,17,18,TIME LIMIT,60,1,100,200,180,12,18,30
+Low guardian energy,24,Original,16,16,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,24,Upgraded,16,16,JOHN ELIMINATED,50,0,0,200,180,10,26,14
+Low guardian energy,25,Original,16,19,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low guardian energy,25,Upgraded,16,19,TIME LIMIT,60,1,100,200,180,12,18,30
+Low guardian energy,26,Original,16,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,26,Upgraded,16,18,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low guardian energy,27,Original,15,15,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Low guardian energy,27,Upgraded,15,15,JOHN ELIMINATED,48,0,0,200,180,9,25,14
+Low guardian energy,28,Original,15,16,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Low guardian energy,28,Upgraded,15,16,ENEMY ELIMINATED,21,1,100,200,0,10,6,5
+Low guardian energy,29,Original,15,19,JOHN ELIMINATED,52,0,0,200,60,0,0,0
+Low guardian energy,29,Upgraded,15,19,JOHN ELIMINATED,52,0,0,200,60,11,36,5
+Low guardian energy,30,Original,19,15,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low guardian energy,30,Upgraded,19,15,ENEMY ELIMINATED,22,1,100,200,0,11,6,5
+Low John energy,1,Original,18,19,ENEMY ELIMINATED,25,1,100,200,0,0,0,0
+Low John energy,1,Upgraded,18,19,ENEMY ELIMINATED,45,1,100,200,0,16,4,25
+Low John energy,2,Original,17,19,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,2,Upgraded,17,19,ENEMY ELIMINATED,24,1,100,200,0,15,4,5
+Low John energy,3,Original,18,16,ENEMY ELIMINATED,25,1,100,200,0,0,0,0
+Low John energy,3,Upgraded,18,16,ENEMY ELIMINATED,25,1,100,200,0,13,7,5
+Low John energy,4,Original,18,15,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low John energy,4,Upgraded,18,15,ENEMY ELIMINATED,43,1,100,200,0,14,3,26
+Low John energy,5,Original,17,16,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low John energy,5,Upgraded,17,16,ENEMY ELIMINATED,45,1,100,200,0,14,4,27
+Low John energy,6,Original,16,16,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low John energy,6,Upgraded,16,16,ENEMY ELIMINATED,42,1,100,200,0,13,4,25
+Low John energy,7,Original,16,18,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low John energy,7,Upgraded,16,18,ENEMY ELIMINATED,23,1,100,200,0,13,5,5
+Low John energy,8,Original,19,17,ENEMY ELIMINATED,26,1,100,200,0,0,0,0
+Low John energy,8,Upgraded,19,17,ENEMY ELIMINATED,26,1,100,200,0,15,6,5
+Low John energy,9,Original,18,15,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low John energy,9,Upgraded,18,15,ENEMY ELIMINATED,43,1,100,200,0,14,3,26
+Low John energy,10,Original,17,19,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,10,Upgraded,17,19,ENEMY ELIMINATED,24,1,100,200,0,15,4,5
+Low John energy,11,Original,18,16,ENEMY ELIMINATED,25,1,100,200,0,0,0,0
+Low John energy,11,Upgraded,18,16,ENEMY ELIMINATED,25,1,100,200,0,13,7,5
+Low John energy,12,Original,19,19,ENEMY ELIMINATED,25,1,100,200,0,0,0,0
+Low John energy,12,Upgraded,19,19,ENEMY ELIMINATED,25,1,100,200,0,16,4,5
+Low John energy,13,Original,18,15,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low John energy,13,Upgraded,18,15,ENEMY ELIMINATED,43,1,100,200,0,14,3,26
+Low John energy,14,Original,17,18,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,14,Upgraded,17,18,ENEMY ELIMINATED,44,1,100,200,0,15,4,25
+Low John energy,15,Original,18,17,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,15,Upgraded,18,17,ENEMY ELIMINATED,44,1,100,200,0,15,4,25
+Low John energy,16,Original,19,16,ENEMY ELIMINATED,26,1,100,200,0,0,0,0
+Low John energy,16,Upgraded,19,16,ENEMY ELIMINATED,48,1,100,200,0,15,6,27
+Low John energy,17,Original,15,16,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Low John energy,17,Upgraded,15,16,ENEMY ELIMINATED,21,1,100,200,0,12,4,5
+Low John energy,18,Original,16,19,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,18,Upgraded,16,19,ENEMY ELIMINATED,44,1,100,200,0,15,4,25
+Low John energy,19,Original,17,15,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low John energy,19,Upgraded,17,15,ENEMY ELIMINATED,42,1,100,200,0,13,4,25
+Low John energy,20,Original,17,19,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,20,Upgraded,17,19,ENEMY ELIMINATED,24,1,100,200,0,15,4,5
+Low John energy,21,Original,15,18,ENEMY ELIMINATED,22,1,100,200,0,0,0,0
+Low John energy,21,Upgraded,15,18,ENEMY ELIMINATED,41,1,100,200,0,14,3,24
+Low John energy,22,Original,17,19,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,22,Upgraded,17,19,ENEMY ELIMINATED,24,1,100,200,0,15,4,5
+Low John energy,23,Original,19,17,ENEMY ELIMINATED,26,1,100,200,0,0,0,0
+Low John energy,23,Upgraded,19,17,ENEMY ELIMINATED,26,1,100,200,0,15,6,5
+Low John energy,24,Original,19,17,ENEMY ELIMINATED,26,1,100,200,0,0,0,0
+Low John energy,24,Upgraded,19,17,ENEMY ELIMINATED,26,1,100,200,0,15,6,5
+Low John energy,25,Original,18,16,ENEMY ELIMINATED,25,1,100,200,0,0,0,0
+Low John energy,25,Upgraded,18,16,ENEMY ELIMINATED,25,1,100,200,0,13,7,5
+Low John energy,26,Original,16,18,ENEMY ELIMINATED,23,1,100,200,0,0,0,0
+Low John energy,26,Upgraded,16,18,ENEMY ELIMINATED,23,1,100,200,0,13,5,5
+Low John energy,27,Original,17,19,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,27,Upgraded,17,19,ENEMY ELIMINATED,24,1,100,200,0,15,4,5
+Low John energy,28,Original,16,15,ENEMY ELIMINATED,21,1,100,200,0,0,0,0
+Low John energy,28,Upgraded,16,15,ENEMY ELIMINATED,21,1,100,200,0,12,4,5
+Low John energy,29,Original,17,18,ENEMY ELIMINATED,24,1,100,200,0,0,0,0
+Low John energy,29,Upgraded,17,18,ENEMY ELIMINATED,44,1,100,200,0,15,4,25
+Low John energy,30,Original,19,18,ENEMY ELIMINATED,25,1,100,200,0,0,0,0
+Low John energy,30,Upgraded,19,18,ENEMY ELIMINATED,45,1,100,200,0,16,4,25
