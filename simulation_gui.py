@@ -522,12 +522,11 @@ class SimulationGUI:
                 outcome = "JOHN REACHED SAFETY"
 
             if outcome is None:
-                if self.enemy.is_alive():
-                    self.enemy.state = "PURSUIT"
 
-                    self.enemy.move_towards(
-                        self.john.x,
-                        self.john.y,
+                if self.enemy.is_alive():
+                    self.enemy.act(
+                        self.john,
+                        self.guardian,
                         self.environment,
                         self.pathfinder
                     )

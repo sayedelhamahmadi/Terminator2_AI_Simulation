@@ -59,9 +59,11 @@ def run_experiment(name, john_start, guardian_start,
                 break
 
             if enemy.is_alive():
-                enemy.move_towards(
-                    john.x, john.y,
-                    environment, pathfinder
+                enemy.act(
+                    john,
+                    guardian,
+                    environment,
+                    pathfinder
                 )
 
             guardian_ai.act(environment, pathfinder)
@@ -192,7 +194,7 @@ def main():
         print(f"T-1000 health: {result['enemy_health']}")
 
     # Save actual experiment measurements
-    filename = "experiment_results_after.csv"
+    filename = "experiment_results_t1000_upgrade.csv"
 
     with open(
         filename, "w", newline="", encoding="utf-8"
