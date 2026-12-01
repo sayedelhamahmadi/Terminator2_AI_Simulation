@@ -1,0 +1,11 @@
+guardian_policy,enemy_policy,scenario,outcome,steps,john_survived,john_health,john_energy,guardian_health,guardian_energy,enemy_health,john_escape,john_evade,john_recover,guardian_follow,guardian_guard,guardian_intercept,guardian_recover
+original_guardian,direct_pursuit,Close threat,ENEMY ELIMINATED,6,1,100,94,200,144,0,0,6,0,,,,
+original_guardian,direct_pursuit,Distant threat,ENEMY ELIMINATED,20,1,100,80,200,130,0,13,7,0,,,,
+original_guardian,direct_pursuit,Mid-range threat,ESCAPED,46,1,100,54,200,106,30,7,39,0,,,,
+original_guardian,direct_pursuit,Low guardian energy,ENEMY ELIMINATED,50,1,60,50,200,21,0,13,37,0,,,,
+original_guardian,direct_pursuit,Low John energy,ENEMY ELIMINATED,23,1,100,17,200,131,0,10,8,5,,,,
+improved_guardian,direct_pursuit,Close threat,ENEMY ELIMINATED,6,1,100,94,200,144,0,0,6,0,0,0,6,0
+improved_guardian,direct_pursuit,Distant threat,ENEMY ELIMINATED,20,1,100,80,200,130,0,13,7,0,7,2,11,0
+improved_guardian,direct_pursuit,Mid-range threat,ENEMY ELIMINATED,15,1,100,85,200,136,0,6,9,0,0,1,14,0
+improved_guardian,direct_pursuit,Low guardian energy,ENEMY ELIMINATED,22,1,100,78,200,12,0,13,9,0,5,0,13,4
+improved_guardian,direct_pursuit,Low John energy,ENEMY ELIMINATED,23,1,100,17,200,131,0,10,8,5,9,2,12,0
