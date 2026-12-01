@@ -1,0 +1,6 @@
+scenario,outcome,steps,john_survived,john_health,john_energy,guardian_health,guardian_energy,enemy_health,john_escape,john_evade,john_recover,guardian_follow,guardian_guard,guardian_intercept,guardian_recover
+Close threat,ENEMY ELIMINATED,6,1,100,94,200,144,0,0,6,0,0,0,6,0
+Distant threat,ENEMY ELIMINATED,20,1,100,80,200,130,0,13,7,0,7,2,11,0
+Mid-range threat,ESCAPED,44,1,100,56,200,107,180,6,38,0,0,1,42,0
+Low guardian energy,ENEMY ELIMINATED,22,1,100,78,200,12,0,13,9,0,5,0,13,4
+Low John energy,ENEMY ELIMINATED,23,1,100,17,200,131,0,10,8,5,9,2,12,0
